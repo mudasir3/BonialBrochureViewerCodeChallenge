@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Bonial Brochure Viewer</string>
+    
+    <!-- Screen titles -->
+    <string name="brochure_list_title">Bonial Brochures</string>
+    
+    <!-- Actions -->
+    <string name="retry">Retry</string>
+    <string name="toggle_distance_filter">Toggle distance filter</string>
+    
+    <!-- Messages -->
+    <string name="loading_brochures">Loading brochures…</string>
+    <string name="no_brochures_found">No brochures found</string>
+    <string name="adjust_filters">Try adjusting your filters</string>
+    <string name="error_occurred">Oops! Something went wrong</string>
+    <string name="showing_filtered_brochures">Showing %1$d of %2$d brochures within 5km</string>
+    <string name="distance_away">%.1f km away</string>
+    
+    <!-- Content descriptions -->
+    <string name="brochure_image">Brochure image for %1$s</string>
+    <string name="placeholder_brochure_image">Placeholder brochure image</string>
+    <string name="error_icon">Error</string>
+    
+    <!-- Badges -->
+    <string name="premium_badge">PREMIUM</string>
+    
+    <!-- Permissions -->
+    <string name="location_permission_required">Location permission required for distance filtering</string>
+    <string name="location_permission_denied">Location permission denied</string>
+</resources>
